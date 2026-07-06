@@ -28,4 +28,14 @@ Implemented:
  - [] Console
  - [] Logger
 
+# Directory Layout
+docs/
+    L documentation 
+
+# Boot Process
+1. ROM Bootloader 
+2. 2nd Stage Bootloader 
+3. kernel_main()
+4. Hardware Initialization
+5. 
 
